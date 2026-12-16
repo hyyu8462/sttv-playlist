@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16 23:11:47 +0800",
+  "generated_at": "2026-12-17 06:56:25 +0800",
   "days": 30,
   "channels": {
     "st1": {
       "name": "汕头新闻综合",
-      "today_pathname": "p4sgKgX",
-      "today_url": "https://sttv-hls.strtv.cn/lKGXIQa/500/p4sgKgX.m3u8?sign=1a79f27d121ebe548301543af90d594e&t=6d03ddb3"
+      "today_pathname": "54slnG0",
+      "today_url": "https://sttv-hls.strtv.cn/lKGXIQa/500/54slnG0.m3u8?sign=a6b7b34dc1549bbeddcfaaa2a9d7cd63&t=6d044a99"
     },
     "st2": {
       "name": "汕头经济生活",
-      "today_pathname": "f62fxgJ",
-      "today_url": "https://sttv-hls.strtv.cn/7xjJK9d/500/f62fxgJ.m3u8?sign=50ee3817d2f5f045fd560748c2a4cded&t=6d03ddb3"
+      "today_pathname": "v527nj0",
+      "today_url": "https://sttv-hls.strtv.cn/7xjJK9d/500/v527nj0.m3u8?sign=d656331b4e371bbbd2cdfec14cd6e1c8&t=6d044a99"
     }
   }
 }
